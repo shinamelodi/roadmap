@@ -1,0 +1,1214 @@
+{
+  "meta": {
+    "last_updated": "2026-12-09 13:52",
+    "brand": "Sobat Pengadaan",
+    "tagline": "Memahami Aturan, Memudahkan Pengadaan"
+  },
+  "checklist": [
+    {
+      "ID": "F1-01",
+      "Fase": "Fase 1: Fondasi",
+      "Minggu": "Minggu 1",
+      "Kategori": "Kepatuhan/Etik",
+      "Aktivitas": "Tetapkan pedoman operasional independen Sobat Pengadaan (jam non-dinas, tanpa atribut BP2JK, murni regulasi publik).",
+      "Alat": "Dokumen SOP Pribadi",
+      "Status": "Belum Mulai",
+      "Prioritas": "Tinggi",
+      "Target": "2026-12-13",
+      "Catatan": ""
+    },
+    {
+      "ID": "F1-02",
+      "Fase": "Fase 1: Fondasi",
+      "Minggu": "Minggu 1",
+      "Kategori": "Website",
+      "Aktivitas": "Finalisasi kerangka landing page Sobat Pengadaan dengan palet Navy (#1B2A4A), Teal (#3D8B8B), Gold (#C9A961).",
+      "Alat": "Antigravity (Neon/Sonnet)",
+      "Status": "Sedang Berjalan",
+      "Prioritas": "Tinggi",
+      "Target": "2026-12-16",
+      "Catatan": "Website sedang dalam tahap pembangunan."
+    },
+    {
+      "ID": "F1-03",
+      "Fase": "Fase 1: Fondasi",
+      "Minggu": "Minggu 1",
+      "Kategori": "Website",
+      "Aktivitas": "Susun menu navigasi berbasis 5 Tahap Alur PBJ (Perencanaan, Persiapan, Pemilihan, Kontrak, Serah Terima/SPSE) + tombol jalur baca.",
+      "Alat": "Antigravity (Hydrogen)",
+      "Status": "Belum Mulai",
+      "Prioritas": "Tinggi",
+      "Target": "2026-12-18",
+      "Catatan": ""
+    },
+    {
+      "ID": "F1-04",
+      "Fase": "Fase 1: Fondasi",
+      "Minggu": "Minggu 2",
+      "Kategori": "Website",
+      "Aktivitas": "Pasang halaman Blog Artikel SEO, halaman Katalog Produk Digital, dan form tangkap kontak (Lead Magnet).",
+      "Alat": "Next.js/React + Form WA/Email",
+      "Status": "Belum Mulai",
+      "Prioritas": "Tinggi",
+      "Target": "2026-12-22",
+      "Catatan": ""
+    },
+    {
+      "ID": "F1-05",
+      "Fase": "Fase 1: Fondasi",
+      "Minggu": "Minggu 2",
+      "Kategori": "Video & Konten",
+      "Aktivitas": "Revisi video 'Mini Kompetisi E-Katalog V6': perbaiki tulisan 'Rp 200 M' -> 'Rp 200 Juta' (menit 01:40) & rapikan overlay istilah asing.",
+      "Alat": "FFmpeg / Editor Ringan",
+      "Status": "Sedang Berjalan",
+      "Prioritas": "Tinggi",
+      "Target": "2026-12-23",
+      "Catatan": "Draft video 6m26s sudah jadi dari Gemini Notebook."
+    },
+    {
+      "ID": "F1-06",
+      "Fase": "Fase 1: Fondasi",
+      "Minggu": "Minggu 2",
+      "Kategori": "Video & Konten",
+      "Aktivitas": "Buat 3 klip pendek vertikal 9:16 (45-60 detik) dari materi Mini Kompetisi V6 tanpa watermark menggunakan brand Sobat Pengadaan.",
+      "Alat": "Remotion / Manim",
+      "Status": "Belum Mulai",
+      "Prioritas": "Tinggi",
+      "Target": "2026-12-26",
+      "Catatan": "Hook: Gembok otomatis, Ghosting pemenang, Batas 200 Juta."
+    },
+    {
+      "ID": "F1-07",
+      "Fase": "Fase 1: Fondasi",
+      "Minggu": "Minggu 3",
+      "Kategori": "Marketing/Funnel",
+      "Aktivitas": "Buat 1 Lead Magnet gratis berkualitas tinggi: 'Checklist Anti-Gugur Mini Kompetisi V6 + Matriks Kewenangan PP vs Pokja (PDF)'.",
+      "Alat": "Canva / HTML-PDF",
+      "Status": "Belum Mulai",
+      "Prioritas": "Tinggi",
+      "Target": "2026-12-29",
+      "Catatan": ""
+    },
+    {
+      "ID": "F1-08",
+      "Fase": "Fase 1: Fondasi",
+      "Minggu": "Minggu 3",
+      "Kategori": "Produk Digital",
+      "Aktivitas": "Rakit Produk Pintu Masuk #1: Database Excel AHSP Otomatis (Bidang Cipta Karya / Bina Marga) dari hasil ekstraksi app_ahsp.py.",
+      "Alat": "app_ahsp.py + openpyxl + VBA",
+      "Status": "Belum Mulai",
+      "Prioritas": "Tinggi",
+      "Target": "2027-01-02",
+      "Catatan": "Pastikan formula & makro teruji bersih di Excel Windows."
+    },
+    {
+      "ID": "F1-09",
+      "Fase": "Fase 1: Fondasi",
+      "Minggu": "Minggu 3",
+      "Kategori": "Produk Digital",
+      "Aktivitas": "Rekam video demo 3 menit (screen recording) cara memakai Database Excel AHSP + tulis panduan singkat PDF (1-2 halaman).",
+      "Alat": "OBS Studio + PDF",
+      "Status": "Belum Mulai",
+      "Prioritas": "Sedang",
+      "Target": "2027-01-04",
+      "Catatan": ""
+    },
+    {
+      "ID": "F1-10",
+      "Fase": "Fase 1: Fondasi",
+      "Minggu": "Minggu 4",
+      "Kategori": "Marketing/Funnel",
+      "Aktivitas": "Daftar & aktifkan Payment Gateway produk digital lokal (Mayar / Lynk.id / Scalev) untuk pengiriman file Excel otomatis 24 jam.",
+      "Alat": "Mayar / Lynk.id",
+      "Status": "Belum Mulai",
+      "Prioritas": "Tinggi",
+      "Target": "2027-01-06",
+      "Catatan": ""
+    },
+    {
+      "ID": "F1-11",
+      "Fase": "Fase 1: Fondasi",
+      "Minggu": "Minggu 4",
+      "Kategori": "Website",
+      "Aktivitas": "Deploy website ke domain resmi (sobatpengadaan.id / .com), pasang Google Analytics 4 & Google Search Console.",
+      "Alat": "Vercel/Cloudflare + GA4/GSC",
+      "Status": "Belum Mulai",
+      "Prioritas": "Tinggi",
+      "Target": "2027-01-08",
+      "Catatan": ""
+    },
+    {
+      "ID": "F1-12",
+      "Fase": "Fase 1: Fondasi",
+      "Minggu": "Minggu 4",
+      "Kategori": "Video & Konten",
+      "Aktivitas": "Publikasikan paket perdana: 1 Artikel Tuntas Mini Kompetisi V6 + 1 Video YouTube penuh + 3 Klip Pendek (Reels/TikTok/Shorts).",
+      "Alat": "YouTube, IG, TikTok, Web",
+      "Status": "Belum Mulai",
+      "Prioritas": "Tinggi",
+      "Target": "2027-01-10",
+      "Catatan": "Soft launch resmi Sobat Pengadaan."
+    },
+    {
+      "ID": "F2-01",
+      "Fase": "Fase 2: Mesin Konten",
+      "Minggu": "Minggu 5",
+      "Kategori": "Teknis/Automasi",
+      "Aktivitas": "Integrasikan Gemini API Key (.env) ke pipeline buat_video.py / produksi.mjs untuk mengubah artikel teks -> JSON adegan otomatis.",
+      "Alat": "Gemini API + Python/Node.js",
+      "Status": "Belum Mulai",
+      "Prioritas": "Tinggi",
+      "Target": "2027-01-14",
+      "Catatan": ""
+    },
+    {
+      "ID": "F2-02",
+      "Fase": "Fase 2: Mesin Konten",
+      "Minggu": "Minggu 5",
+      "Kategori": "Teknis/Automasi",
+      "Aktivitas": "Selesaikan app auto-dubbing Streamlit (FFmpeg + Gemini + Edge-TTS) untuk video sinematik NotebookLM berbahasa Indonesia.",
+      "Alat": "Streamlit + FFmpeg + Edge-TTS",
+      "Status": "Belum Mulai",
+      "Prioritas": "Sedang",
+      "Target": "2027-01-17",
+      "Catatan": ""
+    },
+    {
+      "ID": "F2-03",
+      "Fase": "Fase 2: Mesin Konten",
+      "Minggu": "Minggu 5",
+      "Kategori": "Video & Konten",
+      "Aktivitas": "Produksi & terbitkan Konten #2 & #3 (Tahap Persiapan): Cara Hitung AHSP Terbaru & Komponen Biaya SMKK Konstruksi.",
+      "Alat": "Web + YouTube + 6 Shorts",
+      "Status": "Belum Mulai",
+      "Prioritas": "Tinggi",
+      "Target": "2027-01-20",
+      "Catatan": "Sisipkan CTA kontekstual ke Database Excel AHSP."
+    },
+    {
+      "ID": "F2-04",
+      "Fase": "Fase 2: Mesin Konten",
+      "Minggu": "Minggu 6",
+      "Kategori": "Video & Konten",
+      "Aktivitas": "Produksi & terbitkan Konten #4 & #5 (Tahap Pemilihan): Bedah Perlem LKPP Terbaru vs Lama & Cek Kualifikasi SBU/KD.",
+      "Alat": "Web + YouTube + 6 Shorts",
+      "Status": "Belum Mulai",
+      "Prioritas": "Tinggi",
+      "Target": "2027-01-27",
+      "Catatan": ""
+    },
+    {
+      "ID": "F2-05",
+      "Fase": "Fase 2: Mesin Konten",
+      "Minggu": "Minggu 6",
+      "Kategori": "Produk Digital",
+      "Aktivitas": "Siapkan Lead Magnet #2: 'Sampel 10 Item Excel AHSP + Rumus Otomatis' untuk menarik praktisi penyusun HPS/RAB.",
+      "Alat": "Excel (openpyxl)",
+      "Status": "Belum Mulai",
+      "Prioritas": "Sedang",
+      "Target": "2027-01-29",
+      "Catatan": ""
+    },
+    {
+      "ID": "F2-06",
+      "Fase": "Fase 2: Mesin Konten",
+      "Minggu": "Minggu 7",
+      "Kategori": "Video & Konten",
+      "Aktivitas": "Produksi & terbitkan Konten #6 & #7: Analisis Kewajaran Harga di Bawah 80% HPS & Tata Cara Klarifikasi Penawaran.",
+      "Alat": "Web + YouTube + 6 Shorts",
+      "Status": "Belum Mulai",
+      "Prioritas": "Tinggi",
+      "Target": "2027-02-03",
+      "Catatan": ""
+    },
+    {
+      "ID": "F2-07",
+      "Fase": "Fase 2: Mesin Konten",
+      "Minggu": "Minggu 7",
+      "Kategori": "Marketing/Funnel",
+      "Aktivitas": "Buat urutan pesan sapaan otomatis (WhatsApp/Email Welcome Series 3 hari) bagi pengunduh Lead Magnet menuju produk Excel AHSP.",
+      "Alat": "Email Marketing / WA Tool",
+      "Status": "Belum Mulai",
+      "Prioritas": "Sedang",
+      "Target": "2027-02-05",
+      "Catatan": ""
+    },
+    {
+      "ID": "F2-08",
+      "Fase": "Fase 2: Mesin Konten",
+      "Minggu": "Minggu 8",
+      "Kategori": "Video & Konten",
+      "Aktivitas": "Produksi & terbitkan Konten #8 & #9: Mekanisme Sanggah & Sanggah Banding serta Kesalahan Umum Evaluasi Teknis.",
+      "Alat": "Web + YouTube + 6 Shorts",
+      "Status": "Belum Mulai",
+      "Prioritas": "Tinggi",
+      "Target": "2027-02-10",
+      "Catatan": ""
+    },
+    {
+      "ID": "F2-09",
+      "Fase": "Fase 2: Mesin Konten",
+      "Minggu": "Minggu 8",
+      "Kategori": "Produk Digital",
+      "Aktivitas": "Lengkapi Produk Pintu Masuk #2: Database Excel AHSP untuk bidang kedua (Bina Marga Lampiran V / Umum) + paket Pro Bundle.",
+      "Alat": "app_ahsp.py + Excel",
+      "Status": "Belum Mulai",
+      "Prioritas": "Tinggi",
+      "Target": "2027-02-12",
+      "Catatan": "Opsi individu (99rb) & Pro Bundle (399rb)."
+    },
+    {
+      "ID": "F2-10",
+      "Fase": "Fase 2: Mesin Konten",
+      "Minggu": "Minggu 8",
+      "Kategori": "Marketing/Funnel",
+      "Aktivitas": "Kumpulkan minimal 5 testimoni asli dari pembeli pertama Database Excel AHSP & pasang di landing page sebagai bukti sosial.",
+      "Alat": "WA / Form Feedback + Web",
+      "Status": "Belum Mulai",
+      "Prioritas": "Tinggi",
+      "Target": "2027-02-14",
+      "Catatan": ""
+    },
+    {
+      "ID": "F2-11",
+      "Fase": "Fase 2: Mesin Konten",
+      "Minggu": "Minggu 8",
+      "Kategori": "Website",
+      "Aktivitas": "Audit performa SEO awal via Google Search Console & YouTube Studio: identifikasi 3 topik dengan klik/tanya terbanyak.",
+      "Alat": "GSC + YouTube Studio",
+      "Status": "Belum Mulai",
+      "Prioritas": "Sedang",
+      "Target": "2027-02-15",
+      "Catatan": ""
+    },
+    {
+      "ID": "F2-12",
+      "Fase": "Fase 2: Mesin Konten",
+      "Minggu": "Minggu 8",
+      "Kategori": "Marketing/Funnel",
+      "Aktivitas": "Buat survei singkat 3 pertanyaan ke database kontak untuk memvalidasi topik kelas praktik berbayar pertama.",
+      "Alat": "Google Forms / Tally",
+      "Status": "Belum Mulai",
+      "Prioritas": "Tinggi",
+      "Target": "2027-02-16",
+      "Catatan": ""
+    },
+    {
+      "ID": "F3-01",
+      "Fase": "Fase 3: Validasi Kelas",
+      "Minggu": "Minggu 9",
+      "Kategori": "Produk Digital",
+      "Aktivitas": "Susun kurikulum Kelas Praktik #1 (misal: 'Praktik Penyusunan HPS & AHSP Otomatis + Simulasi Mini Kompetisi V6').",
+      "Alat": "Gemini 4 Carbon + Google Docs",
+      "Status": "Belum Mulai",
+      "Prioritas": "Tinggi",
+      "Target": "2027-02-20",
+      "Catatan": "Fokus 80% screen recording praktik & bedah kertas kerja."
+    },
+    {
+      "ID": "F3-02",
+      "Fase": "Fase 3: Validasi Kelas",
+      "Minggu": "Minggu 9",
+      "Kategori": "Produk Digital",
+      "Aktivitas": "Siapkan paket file kerja peserta kelas: Template Kertas Kerja HPS, Kertas Kerja Kewajaran Harga, & Slide PPTX resolusi penuh.",
+      "Alat": "Excel + PPTX + PDF",
+      "Status": "Belum Mulai",
+      "Prioritas": "Tinggi",
+      "Target": "2027-02-23",
+      "Catatan": ""
+    },
+    {
+      "ID": "F3-03",
+      "Fase": "Fase 3: Validasi Kelas",
+      "Minggu": "Minggu 9",
+      "Kategori": "Website",
+      "Aktivitas": "Bangun halaman penjualan (Sales Page) khusus Kelas Live Workshop dengan video preview streaming 2-3 menit (tanpa download).",
+      "Alat": "Antigravity + YouTube Unlisted",
+      "Status": "Belum Mulai",
+      "Prioritas": "Tinggi",
+      "Target": "2027-02-25",
+      "Catatan": ""
+    },
+    {
+      "ID": "F3-04",
+      "Fase": "Fase 3: Validasi Kelas",
+      "Minggu": "Minggu 10",
+      "Kategori": "Marketing/Funnel",
+      "Aktivitas": "Buka pendaftaran Pre-Order (Early Bird) Live Workshop 2 sesi akhir pekan khusus ke pembeli Excel & database kontak.",
+      "Alat": "Broadcast WA/Email + Mayar",
+      "Status": "Belum Mulai",
+      "Prioritas": "Tinggi",
+      "Target": "2027-03-01",
+      "Catatan": "Validasi pasar sebelum produksi penuh."
+    },
+    {
+      "ID": "F3-05",
+      "Fase": "Fase 3: Validasi Kelas",
+      "Minggu": "Minggu 10",
+      "Kategori": "Video & Konten",
+      "Aktivitas": "Produksi & terbitkan Konten #10 & #11 (Tahap Kontrak): Adendum Kontrak, MC-0/MC-100 & Eskalasi Harga Konstruksi.",
+      "Alat": "Web + YouTube + 6 Shorts",
+      "Status": "Belum Mulai",
+      "Prioritas": "Sedang",
+      "Target": "2027-03-04",
+      "Catatan": ""
+    },
+    {
+      "ID": "F3-06",
+      "Fase": "Fase 3: Validasi Kelas",
+      "Minggu": "Minggu 11",
+      "Kategori": "Marketing/Funnel",
+      "Aktivitas": "Jalankan kampanye hitung mundur penutupan pendaftaran Workshop (3 klip pendek + 2 studi kasus di media sosial).",
+      "Alat": "Remotion + IG/TikTok/YT",
+      "Status": "Belum Mulai",
+      "Prioritas": "Tinggi",
+      "Target": "2027-03-08",
+      "Catatan": ""
+    },
+    {
+      "ID": "F3-07",
+      "Fase": "Fase 3: Validasi Kelas",
+      "Minggu": "Minggu 11",
+      "Kategori": "Produk Digital",
+      "Aktivitas": "Eksekusi Live Workshop Batch 1 (Sabtu & Minggu, di luar jam kerja) dengan rekaman layar HD berkualitas jernih.",
+      "Alat": "Zoom + OBS Studio",
+      "Status": "Belum Mulai",
+      "Prioritas": "Tinggi",
+      "Target": "2027-03-14",
+      "Catatan": ""
+    },
+    {
+      "ID": "F3-08",
+      "Fase": "Fase 3: Validasi Kelas",
+      "Minggu": "Minggu 12",
+      "Kategori": "Produk Digital",
+      "Aktivitas": "Edit rekaman Live Workshop menjadi 8-12 modul video terstruktur + unggah ke platform LMS tertutup (Evergreen Course).",
+      "Alat": "Mayar LMS / Utas / Website",
+      "Status": "Belum Mulai",
+      "Prioritas": "Tinggi",
+      "Target": "2027-03-18",
+      "Catatan": ""
+    },
+    {
+      "ID": "F3-09",
+      "Fase": "Fase 3: Validasi Kelas",
+      "Minggu": "Minggu 12",
+      "Kategori": "Marketing/Funnel",
+      "Aktivitas": "Kumpulkan testimoni video/teks peserta Batch 1 & tambahkan ke halaman penjualan Evergreen Course.",
+      "Alat": "Form Evaluasi + Sales Page",
+      "Status": "Belum Mulai",
+      "Prioritas": "Tinggi",
+      "Target": "2027-03-20",
+      "Catatan": ""
+    },
+    {
+      "ID": "F3-10",
+      "Fase": "Fase 3: Validasi Kelas",
+      "Minggu": "Minggu 12",
+      "Kategori": "Video & Konten",
+      "Aktivitas": "Produksi & terbitkan Konten #12 (Tahap Serah Terima): Panduan Lengkap PHO, FHO, dan Masa Pemeliharaan Konstruksi.",
+      "Alat": "Web + YouTube + 3 Shorts",
+      "Status": "Belum Mulai",
+      "Prioritas": "Sedang",
+      "Target": "2027-03-22",
+      "Catatan": ""
+    },
+    {
+      "ID": "F3-11",
+      "Fase": "Fase 3: Validasi Kelas",
+      "Minggu": "Minggu 12",
+      "Kategori": "Marketing/Funnel",
+      "Aktivitas": "Pasang penawaran upsell otomatis: pembeli Excel AHSP langsung ditawari diskon khusus upgrade ke Kelas Praktik.",
+      "Alat": "Mayar / Checkout Funnel",
+      "Status": "Belum Mulai",
+      "Prioritas": "Sedang",
+      "Target": "2027-03-24",
+      "Catatan": ""
+    },
+    {
+      "ID": "F3-12",
+      "Fase": "Fase 3: Validasi Kelas",
+      "Minggu": "Minggu 12",
+      "Kategori": "Kepatuhan/Etik",
+      "Aktivitas": "Review kuartal pertama: evaluasi omzet, biaya, tingkat kepuasan pembeli, serta audit kepatuhan netralitas konten.",
+      "Alat": "Dashboard Streamlit ini",
+      "Status": "Belum Mulai",
+      "Prioritas": "Tinggi",
+      "Target": "2027-03-26",
+      "Catatan": ""
+    },
+    {
+      "ID": "F4-01",
+      "Fase": "Fase 4: Skala & SaaS",
+      "Minggu": "Minggu 13-14",
+      "Kategori": "Teknis/Automasi",
+      "Aktivitas": "Audit & stabilisasi aplikasi spse-scraper-react (backend Python + frontend React) agar siap diakses multi-pengguna via web.",
+      "Alat": "Antigravity + spse-scraper-react",
+      "Status": "Belum Mulai",
+      "Prioritas": "Tinggi",
+      "Target": "2027-04-09",
+      "Catatan": ""
+    },
+    {
+      "ID": "F4-02",
+      "Fase": "Fase 4: Skala & SaaS",
+      "Minggu": "Minggu 14-15",
+      "Kategori": "Teknis/Automasi",
+      "Aktivitas": "Tambahkan fitur AI Ringkasan Syarat Kualifikasi & Filter Paket SPSE menggunakan Gemini API di backend Python.",
+      "Alat": "Gemini API + Python Backend",
+      "Status": "Belum Mulai",
+      "Prioritas": "Sedang",
+      "Target": "2027-04-16",
+      "Catatan": ""
+    },
+    {
+      "ID": "F4-03",
+      "Fase": "Fase 4: Skala & SaaS",
+      "Minggu": "Minggu 15-16",
+      "Kategori": "Produk Digital",
+      "Aktivitas": "Deploy versi Beta Web Dashboard Monitoring SPSE (akses berlangganan bulanan) khusus untuk 20-30 pengguna awal (early adopters).",
+      "Alat": "Render / VPS + Auth",
+      "Status": "Belum Mulai",
+      "Prioritas": "Tinggi",
+      "Target": "2027-04-23",
+      "Catatan": "Data murni bersumber dari portal publik SPSE."
+    },
+    {
+      "ID": "F4-04",
+      "Fase": "Fase 4: Skala & SaaS",
+      "Minggu": "Minggu 16-18",
+      "Kategori": "Produk Digital",
+      "Aktivitas": "Rilis 'Sobat Pengadaan Pro Bundle' (Semua Bidang AHSP + SMKK + Template Kontrak + Akses Update Regulasi 1 Tahun).",
+      "Alat": "Website + Payment Gateway",
+      "Status": "Belum Mulai",
+      "Prioritas": "Tinggi",
+      "Target": "2027-05-07",
+      "Catatan": "Target utama tim kontraktor/konsultan (daya beli tinggi)."
+    },
+    {
+      "ID": "F4-05",
+      "Fase": "Fase 4: Skala & SaaS",
+      "Minggu": "Minggu 17-20",
+      "Kategori": "Video & Konten",
+      "Aktivitas": "Pertahankan ritme konsisten: minimal 2 artikel SEO + 2 video YouTube + 6 klip pendek setiap minggu (+16 paket konten baru).",
+      "Alat": "Pipeline Otomatis Penuh",
+      "Status": "Belum Mulai",
+      "Prioritas": "Tinggi",
+      "Target": "2027-05-21",
+      "Catatan": ""
+    },
+    {
+      "ID": "F4-06",
+      "Fase": "Fase 4: Skala & SaaS",
+      "Minggu": "Minggu 18-19",
+      "Kategori": "Produk Digital",
+      "Aktivitas": "Susun & luncurkan Kelas Praktik #2: 'Manajemen Administrasi Kontrak Konstruksi (MC-0, Adendum, Eskalasi s.d. FHO)'.",
+      "Alat": "Zoom Live -> Evergreen LMS",
+      "Status": "Belum Mulai",
+      "Prioritas": "Sedang",
+      "Target": "2027-05-24",
+      "Catatan": ""
+    },
+    {
+      "ID": "F4-07",
+      "Fase": "Fase 4: Skala & SaaS",
+      "Minggu": "Minggu 19-20",
+      "Kategori": "Marketing/Funnel",
+      "Aktivitas": "Buka program Afiliasi / Referral bagi alumni kelas & pembeli Pro Bundle (komisi 15-20% per penjualan).",
+      "Alat": "Fitur Afiliasi Mayar/Lynk",
+      "Status": "Belum Mulai",
+      "Prioritas": "Sedang",
+      "Target": "2027-05-28",
+      "Catatan": ""
+    },
+    {
+      "ID": "F4-08",
+      "Fase": "Fase 4: Skala & SaaS",
+      "Minggu": "Minggu 20-21",
+      "Kategori": "Website",
+      "Aktivitas": "Tambahkan fitur Kalkulator Interaktif Gratis sederhana di website (Kalkulator Denda Keterlambatan / Simulasi SBU) untuk magnet SEO.",
+      "Alat": "React / Next.js",
+      "Status": "Belum Mulai",
+      "Prioritas": "Sedang",
+      "Target": "2027-06-04",
+      "Catatan": ""
+    },
+    {
+      "ID": "F4-09",
+      "Fase": "Fase 4: Skala & SaaS",
+      "Minggu": "Minggu 21-22",
+      "Kategori": "Marketing/Funnel",
+      "Aktivitas": "Uji coba iklan berbayar skala kecil (Meta/Google Ads Rp 50rb/hari) khusus mengarahkan trafik ke Lead Magnet berkonversi tertinggi.",
+      "Alat": "Meta Ads / Google Ads",
+      "Status": "Belum Mulai",
+      "Prioritas": "Rendah",
+      "Target": "2027-06-11",
+      "Catatan": "Hanya jalankan jika konversi organik sudah terbukti positif."
+    },
+    {
+      "ID": "F4-10",
+      "Fase": "Fase 4: Skala & SaaS",
+      "Minggu": "Minggu 22-23",
+      "Kategori": "Teknis/Automasi",
+      "Aktivitas": "Luncurkan publik Dashboard Monitoring SPSE v1.0 dengan skema langganan bulanan/tahunan (pendapatan berulang / recurring).",
+      "Alat": "spse-scraper-react + Payment",
+      "Status": "Belum Mulai",
+      "Prioritas": "Tinggi",
+      "Target": "2027-06-18",
+      "Catatan": ""
+    },
+    {
+      "ID": "F4-11",
+      "Fase": "Fase 4: Skala & SaaS",
+      "Minggu": "Minggu 23-24",
+      "Kategori": "Marketing/Funnel",
+      "Aktivitas": "Bangun komunitas alumni/pelanggan aktif (Grup WA/Telegram terkurasi) untuk retensi & pembaruan regulasi berkala.",
+      "Alat": "Telegram / WA Community",
+      "Status": "Belum Mulai",
+      "Prioritas": "Sedang",
+      "Target": "2027-06-22",
+      "Catatan": ""
+    },
+    {
+      "ID": "F4-12",
+      "Fase": "Fase 4: Skala & SaaS",
+      "Minggu": "Minggu 24",
+      "Kategori": "Kepatuhan/Etik",
+      "Aktivitas": "Evaluasi Semester 1 menyeluruh: review profitabilitas per lini produk, optimasi otomasi, dan susun Roadmap Semester 2.",
+      "Alat": "Dashboard & Analitik",
+      "Status": "Belum Mulai",
+      "Prioritas": "Tinggi",
+      "Target": "2027-06-28",
+      "Catatan": ""
+    }
+  ],
+  "milestones": [
+    {
+      "No": 1,
+      "Fase": "Fase 1: Fondasi",
+      "Milestone": "Website & Identitas Brand Live",
+      "Deliverable": "Landing page Sobat Pengadaan online dengan navigasi 5 Tahap PBJ, Blog, & Katalog.",
+      "DoD": "Domain aktif HTTPS, tampilan mobile rapi, GA4 & GSC terhubung.",
+      "Mulai": "2026-12-09",
+      "Target": "2027-01-08",
+      "Status": "Sedang Berjalan"
+    },
+    {
+      "No": 2,
+      "Fase": "Fase 1: Fondasi",
+      "Milestone": "Rilis Konten Perdana (Mini Kompetisi V6)",
+      "Deliverable": "1 Artikel SEO tuntas + 1 Video YouTube (revisi Rp 200 Juta) + 3 Klip 9:16.",
+      "DoD": "Zero salah ketik angka/regulasi, terbit serentak di Web, YT, IG, TikTok.",
+      "Mulai": "2026-12-15",
+      "Target": "2027-01-10",
+      "Status": "Sedang Berjalan"
+    },
+    {
+      "No": 3,
+      "Fase": "Fase 1: Fondasi",
+      "Milestone": "Lead Magnet & Produk Pintu Masuk #1 Siap Jual",
+      "Deliverable": "PDF Checklist Anti-Gugur + Database Excel AHSP Otomatis + Payment Gateway aktif.",
+      "DoD": "Uji coba checkout berhasil & pengiriman file Excel otomatis berjalan lancar.",
+      "Mulai": "2026-12-22",
+      "Target": "2027-01-10",
+      "Status": "Belum Mulai"
+    },
+    {
+      "No": 4,
+      "Fase": "Fase 2: Mesin Konten",
+      "Milestone": "Otomatisasi Pipeline Konten Penuh",
+      "Deliverable": "Skrip Artikel->JSON->Video (Gemini API) + App Auto-Dubbing Streamlit berjalan.",
+      "DoD": "Waktu produksi 1 paket konten (artikel+YT+3 shorts) turun di bawah 4 jam.",
+      "Mulai": "2027-01-11",
+      "Target": "2027-01-20",
+      "Status": "Belum Mulai"
+    },
+    {
+      "No": 5,
+      "Fase": "Fase 2: Mesin Konten",
+      "Milestone": "Konsistensi Publikasi 8 Paket Konten Baru",
+      "Deliverable": "Total 9 Artikel SEO tuntas, 9 Video YouTube, & 27 Klip Pendek aktif.",
+      "DoD": "Trafik organik mulai masuk di GSC & minimal 150 kontak terkumpul via Lead Magnet.",
+      "Mulai": "2027-01-15",
+      "Target": "2027-02-14",
+      "Status": "Belum Mulai"
+    },
+    {
+      "No": 6,
+      "Fase": "Fase 2: Mesin Konten",
+      "Milestone": "Traksi Penjualan Pertama & Testimoni",
+      "Deliverable": "Penjualan organik Produk Excel AHSP (Individu & Pro Bundle) + 5 testimoni asli.",
+      "DoD": "Minimal 15 transaksi tervalidasi tanpa komplain error rumus Excel.",
+      "Mulai": "2027-01-25",
+      "Target": "2027-02-16",
+      "Status": "Belum Mulai"
+    },
+    {
+      "No": 7,
+      "Fase": "Fase 3: Validasi Kelas",
+      "Milestone": "Validasi Pasar via Pre-Order Live Workshop",
+      "Deliverable": "Sales page + video preview 2 menit + pembukaan pendaftaran Batch 1.",
+      "DoD": "Minimal 10 peserta berbayar mendaftar sebelum kelas dimulai (validasi demand).",
+      "Mulai": "2027-02-17",
+      "Target": "2027-03-08",
+      "Status": "Belum Mulai"
+    },
+    {
+      "No": 8,
+      "Fase": "Fase 3: Validasi Kelas",
+      "Milestone": "Eksekusi Live Workshop & Konversi Evergreen",
+      "Deliverable": "2 sesi praktik akhir pekan (screen recording) + unggah 8-12 modul ke LMS.",
+      "DoD": "Kepuasan peserta >= 4.5/5 & Evergreen Course siap dijual otomatis 24 jam.",
+      "Mulai": "2027-03-09",
+      "Target": "2027-03-20",
+      "Status": "Belum Mulai"
+    },
+    {
+      "No": 9,
+      "Fase": "Fase 3: Validasi Kelas",
+      "Milestone": "Funnel Otomatis & Upsell Aktif",
+      "Deliverable": "Alur Lead Magnet -> WA/Email Series -> Excel AHSP -> Upsell Kelas berjalan.",
+      "DoD": "Transaksi produk digital terjadi secara pasif tiap minggu tanpa promosi manual.",
+      "Mulai": "2027-03-15",
+      "Target": "2027-03-26",
+      "Status": "Belum Mulai"
+    },
+    {
+      "No": 10,
+      "Fase": "Fase 4: Skala & SaaS",
+      "Milestone": "Rilis Beta Dashboard Monitoring SPSE",
+      "Deliverable": "Aplikasi web spse-scraper-react + ringkasan AI Gemini online untuk 20-30 beta user.",
+      "DoD": "Server stabil, login aktif, data paket SPSE publik terbarui otomatis.",
+      "Mulai": "2027-04-01",
+      "Target": "2027-04-23",
+      "Status": "Belum Mulai"
+    },
+    {
+      "No": 11,
+      "Fase": "Fase 4: Skala & SaaS",
+      "Milestone": "Peluncuran Sobat Pengadaan Pro Bundle",
+      "Deliverable": "Paket lengkap semua bidang AHSP + SMKK + Template Kontrak + Update 1 tahun.",
+      "DoD": "Menjadi penyumbang margin terbesar dari segmen penyedia/kontraktor.",
+      "Mulai": "2027-04-15",
+      "Target": "2027-05-07",
+      "Status": "Belum Mulai"
+    },
+    {
+      "No": 12,
+      "Fase": "Fase 4: Skala & SaaS",
+      "Milestone": "Rilis Kelas Praktik #2 (Manajemen Kontrak)",
+      "Deliverable": "Modul praktik MC-0, Adendum, Eskalasi s.d. FHO + file kerja administrasi.",
+      "DoD": "Terjual ke alumni Batch 1 (repeat order) dan pembeli baru.",
+      "Mulai": "2027-05-01",
+      "Target": "2027-05-24",
+      "Status": "Belum Mulai"
+    },
+    {
+      "No": 13,
+      "Fase": "Fase 4: Skala & SaaS",
+      "Milestone": "Peluncuran Publik SPSE SaaS & Program Afiliasi",
+      "Deliverable": "Langganan bulanan Dashboard SPSE terbuka + sistem komisi afiliasi aktif.",
+      "DoD": "Pendapatan berulang (MRR) terbentuk dari minimal 25 pelanggan aktif.",
+      "Mulai": "2027-05-20",
+      "Target": "2027-06-18",
+      "Status": "Belum Mulai"
+    },
+    {
+      "No": 14,
+      "Fase": "Fase 4: Skala & SaaS",
+      "Milestone": "Audit Semester 1 & Ekosistem Komunitas",
+      "Deliverable": "Total 25+ Artikel SEO, 25+ Video YT, 75+ Shorts, 1.000+ database kontak.",
+      "DoD": "Target omzet 6 bulan tercapai & kepatuhan etik ASN terjaga 100%.",
+      "Mulai": "2027-06-15",
+      "Target": "2027-06-28",
+      "Status": "Belum Mulai"
+    }
+  ],
+  "kpi": [
+    {
+      "No": 1,
+      "Pilar": "Website & SEO",
+      "Indikator": "Jumlah Artikel Tuntas PBJ Terbit",
+      "Satuan": "Artikel",
+      "Target_Bln1": 2.0,
+      "Target_Bln3": 12.0,
+      "Target_Bln6": 28.0,
+      "Realisasi": 0.0,
+      "Sumber": "CMS Website / Blog",
+      "Link": null
+    },
+    {
+      "No": 2,
+      "Pilar": "Website & SEO",
+      "Indikator": "Pengunjung Organik Bulanan Website",
+      "Satuan": "Visitor/bln",
+      "Target_Bln1": 300.0,
+      "Target_Bln3": 2500.0,
+      "Target_Bln6": 8000.0,
+      "Realisasi": 0.0,
+      "Sumber": "Google Analytics 4 & GSC",
+      "Link": null
+    },
+    {
+      "No": 3,
+      "Pilar": "Website & SEO",
+      "Indikator": "Rata-rata Durasi Baca Artikel",
+      "Satuan": "Menit",
+      "Target_Bln1": 2.5,
+      "Target_Bln3": 3.5,
+      "Target_Bln6": 4.0,
+      "Realisasi": 0.0,
+      "Sumber": "Google Analytics 4",
+      "Link": null
+    },
+    {
+      "No": 4,
+      "Pilar": "Konten & Video",
+      "Indikator": "Video Edukasi Lengkap (YouTube)",
+      "Satuan": "Video",
+      "Target_Bln1": 2.0,
+      "Target_Bln3": 12.0,
+      "Target_Bln6": 28.0,
+      "Realisasi": 1.0,
+      "Sumber": "YouTube Studio",
+      "Link": null
+    },
+    {
+      "No": 5,
+      "Pilar": "Konten & Video",
+      "Indikator": "Klip Pendek 9:16 (Reels/TikTok/Shorts)",
+      "Satuan": "Klip",
+      "Target_Bln1": 6.0,
+      "Target_Bln3": 36.0,
+      "Target_Bln6": 84.0,
+      "Realisasi": 0.0,
+      "Sumber": "IG, TikTok, YouTube Shorts",
+      "Link": null
+    },
+    {
+      "No": 6,
+      "Pilar": "Konten & Video",
+      "Indikator": "Total Views Bulanan Semua Kanal Video",
+      "Satuan": "Views/bln",
+      "Target_Bln1": 5000.0,
+      "Target_Bln3": 40000.0,
+      "Target_Bln6": 150000.0,
+      "Realisasi": 0.0,
+      "Sumber": "Analitik Gabungan Kanal",
+      "Link": null
+    },
+    {
+      "No": 7,
+      "Pilar": "Akuisisi Database",
+      "Indikator": "Jumlah Kontak Aktif (Unduh Lead Magnet)",
+      "Satuan": "Kontak",
+      "Target_Bln1": 50.0,
+      "Target_Bln3": 350.0,
+      "Target_Bln6": 1250.0,
+      "Realisasi": 0.0,
+      "Sumber": "Database Email / WA Form",
+      "Link": "lead"
+    },
+    {
+      "No": 8,
+      "Pilar": "Akuisisi Database",
+      "Indikator": "Konversi Pengunjung ke Lead Magnet",
+      "Satuan": "%",
+      "Target_Bln1": 5.0,
+      "Target_Bln3": 8.0,
+      "Target_Bln6": 10.0,
+      "Realisasi": 0.0,
+      "Sumber": "Total Leads / Visitor Web",
+      "Link": null
+    },
+    {
+      "No": 9,
+      "Pilar": "Monetisasi",
+      "Indikator": "Penjualan Database Excel AHSP (Individu)",
+      "Satuan": "Unit (akum)",
+      "Target_Bln1": 5.0,
+      "Target_Bln3": 40.0,
+      "Target_Bln6": 115.0,
+      "Realisasi": 0.0,
+      "Sumber": "Dashboard Payment Gateway",
+      "Link": "tripwire"
+    },
+    {
+      "No": 10,
+      "Pilar": "Monetisasi",
+      "Indikator": "Penjualan Sobat Pengadaan Pro Bundle",
+      "Satuan": "Unit (akum)",
+      "Target_Bln1": 0.0,
+      "Target_Bln3": 10.0,
+      "Target_Bln6": 50.0,
+      "Realisasi": 0.0,
+      "Sumber": "Dashboard Payment Gateway",
+      "Link": "bundle"
+    },
+    {
+      "No": 11,
+      "Pilar": "Monetisasi",
+      "Indikator": "Peserta Kelas Praktik (Live + Evergreen)",
+      "Satuan": "Peserta",
+      "Target_Bln1": 0.0,
+      "Target_Bln3": 18.0,
+      "Target_Bln6": 63.0,
+      "Realisasi": 0.0,
+      "Sumber": "LMS / Payment Gateway",
+      "Link": "course"
+    },
+    {
+      "No": 12,
+      "Pilar": "Monetisasi",
+      "Indikator": "Pelanggan Aktif Web Dashboard SPSE",
+      "Satuan": "Subscriber",
+      "Target_Bln1": 0.0,
+      "Target_Bln3": 0.0,
+      "Target_Bln6": 35.0,
+      "Realisasi": 0.0,
+      "Sumber": "Sistem Langganan SaaS",
+      "Link": "saas"
+    },
+    {
+      "No": 13,
+      "Pilar": "Monetisasi",
+      "Indikator": "Akumulasi Omzet Bruto (Rp)",
+      "Satuan": "Rupiah",
+      "Target_Bln1": 495000.0,
+      "Target_Bln3": 16932000.0,
+      "Target_Bln6": 73947000.0,
+      "Realisasi": 0.0,
+      "Sumber": "Simulasi Monetisasi",
+      "Link": "revenue"
+    },
+    {
+      "No": 14,
+      "Pilar": "Efisiensi & Etik",
+      "Indikator": "Waktu Produksi per 1 Paket Konten",
+      "Satuan": "Jam (<=)",
+      "Target_Bln1": 6.0,
+      "Target_Bln3": 4.0,
+      "Target_Bln6": 3.0,
+      "Realisasi": 0.0,
+      "Sumber": "Log Kerja Pribadi",
+      "Link": null
+    },
+    {
+      "No": 15,
+      "Pilar": "Efisiensi & Etik",
+      "Indikator": "Kepatuhan Etik ASN & Akurasi Regulasi",
+      "Satuan": "%",
+      "Target_Bln1": 100.0,
+      "Target_Bln3": 100.0,
+      "Target_Bln6": 100.0,
+      "Realisasi": 100.0,
+      "Sumber": "Audit Mandiri",
+      "Link": null
+    }
+  ],
+  "content_bank": [
+    {
+      "No": 1,
+      "Tahap_PBJ": "3. Pemilihan",
+      "Judul": "Alur Lengkap Mini Kompetisi E-Katalog V6: Dari Persiapan s.d. Kontrak",
+      "Hook_3_Klip": "1) Momen gembok otomatis saat 1 penawaran masuk | 2) Menang tapi lupa konfirmasi = sanksi | 3) Batas Rp 200 Juta: PP vs Pokja",
+      "Format_Video": "Gemini Notebook + Revisi FFmpeg",
+      "Lead_Magnet": "Checklist Anti-Gugur Mini Kompetisi V6 (PDF)",
+      "Target_Produk": "Kelas Praktik Mini Kompetisi & HPS",
+      "Status": "Render Video"
+    },
+    {
+      "No": 2,
+      "Tahap_PBJ": "2. Persiapan",
+      "Judul": "Panduan Lengkap Cara Hitung AHSP Terbaru (Umum, Cipta Karya & Bina Marga)",
+      "Hook_3_Klip": "1) Beda koefisien lama vs baru | 2) Kesalahan umum salah input indeks upah/bahan | 3) Hitung manual 15 menit vs otomatis 10 detik",
+      "Format_Video": "Remotion / Manim Presisi",
+      "Lead_Magnet": "Sampel 10 Item Database Excel AHSP",
+      "Target_Produk": "Database Excel AHSP Otomatis",
+      "Status": "Ide"
+    },
+    {
+      "No": 3,
+      "Tahap_PBJ": "2. Persiapan",
+      "Judul": "Komponen Wajib Biaya SMKK dalam HPS & RAB Konstruksi",
+      "Hook_3_Klip": "1) 9 komponen SMKK yang sering terlewat | 2) Apakah biaya SMKK boleh nol? | 3) Cara cek kewajaran biaya K3 di penawaran",
+      "Format_Video": "Gemini Notebook + Remotion",
+      "Lead_Magnet": "Checklist 9 Komponen SMKK (PDF)",
+      "Target_Produk": "Pro Bundle AHSP + SMKK",
+      "Status": "Ide"
+    },
+    {
+      "No": 4,
+      "Tahap_PBJ": "3. Pemilihan",
+      "Judul": "Perbandingan Perlem LKPP Terbaru vs Perlem 12/2021: Apa yang Berubah?",
+      "Hook_3_Klip": "1) 3 perubahan paling krusial di evaluasi tender | 2) Dampak aturan baru bagi Pokja & Kontraktor | 3) Poin yang bikin penawaran gugur instan",
+      "Format_Video": "Gemini Notebook + Slide Overlay",
+      "Lead_Magnet": "Matriks Komparasi Pasal Perlem (PDF)",
+      "Target_Produk": "Kelas Praktik Pemilihan PBJ",
+      "Status": "Ide"
+    },
+    {
+      "No": 5,
+      "Tahap_PBJ": "3. Pemilihan",
+      "Judul": "Cara Tepat Membaca Syarat Kualifikasi SBU, KBLI & Kemampuan Dasar (KD)",
+      "Hook_3_Klip": "1) Salah subklasifikasi SBU = langsung gugur | 2) Rumus cepat hitung KD agar tidak salah klaim | 3) Cara cek validitas SBU sebelum upload",
+      "Format_Video": "Remotion / Manim Presisi",
+      "Lead_Magnet": "Kalkulator & Checklist Kualifikasi SBU",
+      "Target_Produk": "Kelas Praktik Pemilihan PBJ",
+      "Status": "Ide"
+    },
+    {
+      "No": 6,
+      "Tahap_PBJ": "2. Persiapan",
+      "Judul": "Teknik Menyusun HPS yang Wajar & Aman dari Temuan Audit",
+      "Hook_3_Klip": "1) Sumber referensi harga yang sah menurut aturan | 2) Bedanya HPS vs Pagu Anggaran vs Harga Pasar | 3) Kenapa survei harga tunggal sangat berisiko",
+      "Format_Video": "Gemini Notebook + Screen Rec",
+      "Lead_Magnet": "Template Kertas Kerja Survei Harga",
+      "Target_Produk": "Database Excel AHSP & Kelas HPS",
+      "Status": "Ide"
+    },
+    {
+      "No": 7,
+      "Tahap_PBJ": "3. Pemilihan",
+      "Judul": "Evaluasi Kewajaran Harga Penawaran di Bawah 80% HPS: Langkah Klarifikasi",
+      "Hook_3_Klip": "1) Menawar <80% HPS tidak otomatis gugur | 2) Cara kerja klarifikasi harga satuan timpang | 3) Risiko Jaminan Pelaksanaan naik jadi 5% HPS",
+      "Format_Video": "Remotion / Manim Presisi",
+      "Lead_Magnet": "Checklist Klarifikasi Harga Timpang",
+      "Target_Produk": "Kelas Praktik HPS & Evaluasi",
+      "Status": "Ide"
+    },
+    {
+      "No": 8,
+      "Tahap_PBJ": "3. Pemilihan",
+      "Judul": "Prosedur Sanggah & Sanggah Banding Tender Konstruksi yang Benar",
+      "Hook_3_Klip": "1) Kapan sanggah pasti ditolak vs diterima | 2) Syarat jaminan sanggah banding 1% HPS | 3) Menghitung tenggat hari kerja agar tak telat",
+      "Format_Video": "Gemini Notebook",
+      "Lead_Magnet": "Template Kerangka Surat Sanggah",
+      "Target_Produk": "Kelas Praktik Pemilihan PBJ",
+      "Status": "Ide"
+    },
+    {
+      "No": 9,
+      "Tahap_PBJ": "1. Perencanaan",
+      "Judul": "Kesalahan Fatal Pemaketan Pekerjaan Konstruksi & Penyusunan KAK/RUP",
+      "Hook_3_Klip": "1) Larangan memecah paket untuk hindari tender | 2) Isi wajib KAK agar tidak memicu adendum | 3) Cara membaca peluang paket sejak RUP tayang",
+      "Format_Video": "Gemini Notebook",
+      "Lead_Magnet": "Checklist Review KAK & Pemaketan",
+      "Target_Produk": "Template Kertas Kerja Perencanaan",
+      "Status": "Ide"
+    },
+    {
+      "No": 10,
+      "Tahap_PBJ": "4. Kontrak",
+      "Judul": "Panduan Mutual Check (MC-0 / MC-100) & Adendum Kontrak Konstruksi",
+      "Hook_3_Klip": "1) Batas maksimal tambah-kurang nilai kontrak 10% | 2) Beda kontrak Lumsum vs Harga Satuan saat MC-0 | 3) Dokumen wajib agar adendum lolos pemeriksaan",
+      "Format_Video": "Screen Recording + Remotion",
+      "Lead_Magnet": "Checklist Kelengkapan Dokumen Adendum",
+      "Target_Produk": "Kelas Praktik Manajemen Kontrak",
+      "Status": "Ide"
+    },
+    {
+      "No": 11,
+      "Tahap_PBJ": "4. Kontrak",
+      "Judul": "Aturan Denda Keterlambatan, Pemberian Kesempatan 50 Hari & Pemutusan Kontrak",
+      "Hook_3_Klip": "1) Denda 1/1000 per hari: dari sisa atau total kontrak? | 2) Syarat PPK boleh memberi perpanjangan 50 hari | 3) Kapan penyedia masuk Daftar Hitam",
+      "Format_Video": "Remotion / Manim Presisi",
+      "Lead_Magnet": "Kalkulator Simulasi Denda (Web)",
+      "Target_Produk": "Kelas Praktik Manajemen Kontrak",
+      "Status": "Ide"
+    },
+    {
+      "No": 12,
+      "Tahap_PBJ": "5. Serah Terima & SPSE",
+      "Judul": "Panduan PHO, FHO & Cara Memantau Data Publik Tender SPSE Secara Efisien",
+      "Hook_3_Klip": "1) Perbedaan hak & tanggung jawab saat PHO vs FHO | 2) Cara baca tren pagu & histori paket di SPSE | 3) Menghemat waktu cari paket tender tiap pagi",
+      "Format_Video": "Screen Recording Demo SPSE",
+      "Lead_Magnet": "Akses Trial Dashboard SPSE (7 Hari)",
+      "Target_Produk": "Langganan Web Dashboard SPSE",
+      "Status": "Ide"
+    }
+  ],
+  "monetization_products": [
+    {
+      "Key": "lead",
+      "Produk": "Lead Magnet Gratis (Checklist / Sampel AHSP)",
+      "Harga": 0,
+      "Bln1": 50,
+      "Bln2": 120,
+      "Bln3": 180,
+      "Bln4": 250,
+      "Bln5": 300,
+      "Bln6": 350
+    },
+    {
+      "Key": "tripwire",
+      "Produk": "Tripwire: Database Excel AHSP per Bidang",
+      "Harga": 99000,
+      "Bln1": 5,
+      "Bln2": 15,
+      "Bln3": 20,
+      "Bln4": 25,
+      "Bln5": 25,
+      "Bln6": 25
+    },
+    {
+      "Key": "bundle",
+      "Produk": "Pro Bundle: Semua Bidang AHSP + SMKK + Update",
+      "Harga": 399000,
+      "Bln1": 0,
+      "Bln2": 4,
+      "Bln3": 6,
+      "Bln4": 10,
+      "Bln5": 14,
+      "Bln6": 16
+    },
+    {
+      "Key": "course",
+      "Produk": "Core Offer: Kelas Praktik (Workshop / Evergreen)",
+      "Harga": 499000,
+      "Bln1": 0,
+      "Bln2": 0,
+      "Bln3": 18,
+      "Bln4": 12,
+      "Bln5": 15,
+      "Bln6": 18
+    },
+    {
+      "Key": "saas",
+      "Produk": "Recurring SaaS: Web Dashboard SPSE (Bulanan)",
+      "Harga": 149000,
+      "Bln1": 0,
+      "Bln2": 0,
+      "Bln3": 0,
+      "Bln4": 15,
+      "Bln5": 25,
+      "Bln6": 35
+    }
+  ],
+  "monetization_costs": [
+    {
+      "Komponen": "Domain, Hosting & Server Web/SPSE",
+      "Bln1": 250000,
+      "Bln2": 100000,
+      "Bln3": 100000,
+      "Bln4": 250000,
+      "Bln5": 250000,
+      "Bln6": 250000
+    },
+    {
+      "Komponen": "Langganan Google AI Pro (Promo Mhs)",
+      "Bln1": 77000,
+      "Bln2": 77000,
+      "Bln3": 77000,
+      "Bln4": 77000,
+      "Bln5": 77000,
+      "Bln6": 77000
+    },
+    {
+      "Komponen": "Gemini API / Cloud & Zoom/Tools",
+      "Bln1": 50000,
+      "Bln2": 100000,
+      "Bln3": 250000,
+      "Bln4": 200000,
+      "Bln5": 200000,
+      "Bln6": 250000
+    },
+    {
+      "Komponen": "Anggaran Uji Coba Iklan / Promosi",
+      "Bln1": 0,
+      "Bln2": 0,
+      "Bln3": 300000,
+      "Bln4": 500000,
+      "Bln5": 750000,
+      "Bln6": 1000000
+    }
+  ],
+  "pg_fee_pct": 3.0,
+  "compliance": [
+    {
+      "Aspek": "Identitas Brand",
+      "Wajib": "Gunakan nama merek independen 'Sobat Pengadaan' sebagai edukator umum.",
+      "Dilarang": "Menonjolkan jabatan, logo instansi, atau mengatasnamakan BP2JK/Kementerian dalam promosi produk.",
+      "Risiko": "Sangat Tinggi",
+      "Patuh": true
+    },
+    {
+      "Aspek": "Waktu & Fasilitas",
+      "Wajib": "Produksi konten, coding, dan kelas Live dilakukan murni di luar jam kedinasan menggunakan laptop/internet pribadi.",
+      "Dilarang": "Menggunakan komputer kantor, jam kerja dinas, atau fasilitas negara untuk mengurus produk berbayar.",
+      "Risiko": "Sangat Tinggi",
+      "Patuh": true
+    },
+    {
+      "Aspek": "Benturan Kepentingan",
+      "Wajib": "Jual produk netral & terbuka untuk semua (database AHSP publik, kelas regulasi umum, dashboard data publik).",
+      "Dilarang": "Menawarkan jasa konsultasi privat, review dokumen penawaran paket aktif, atau pendampingan pemenangan tender.",
+      "Risiko": "Sangat Tinggi",
+      "Patuh": true
+    },
+    {
+      "Aspek": "Sumber Data & Materi",
+      "Wajib": "Gunakan 100% regulasi resmi publik (Perpres, Perlem LKPP, Permen PU) dan contoh kasus fiktif/simulasi.",
+      "Dilarang": "Membocorkan dokumen internal, kertas kerja evaluasi paket aktif, atau data non-publik instansi.",
+      "Risiko": "Sangat Tinggi",
+      "Patuh": true
+    },
+    {
+      "Aspek": "Akurasi Teknis (QA)",
+      "Wajib": "Selalu cek ulang satuan nominal (Juta vs Miliar), nomor pasal, & rumus Excel hasil AI sebelum terbit.",
+      "Dilarang": "Mengunggah mentah-mentah output AI (teks/video/Excel) tanpa verifikasi manual.",
+      "Risiko": "Tinggi",
+      "Patuh": true
+    }
+  ],
+  "tech_stack": [
+    {
+      "Area": "Strategi Bisnis & Kurikulum",
+      "Alat_Model": "Gemini 4 Carbon",
+      "Peran": "Menyusun kurikulum kelas, analisis kompetitor, & arsitektur sistem besar (pakai di tahap blueprint saja).",
+      "Prioritas": "Saat Perencanaan"
+    },
+    {
+      "Area": "Fondasi Website & UI/UX",
+      "Alat_Model": "Gemini 4 Neon / Claude Sonnet 5.5",
+      "Peran": "Membangun struktur React/Next.js, layout landing page, & merapikan detail desain Tailwind.",
+      "Prioritas": "Tahap Bangun Awal"
+    },
+    {
+      "Area": "Revisi Cepat & Copywriting",
+      "Alat_Model": "Gemini 4 Hydrogen",
+      "Peran": "Mengisi teks blog, variasi hook video pendek, caption sosmed, & perbaikan CSS ringan (sangat hemat kuota).",
+      "Prioritas": "Harian / Rutin"
+    },
+    {
+      "Area": "Video Konsep 5-8 Menit",
+      "Alat_Model": "Gemini NotebookLM + FFmpeg",
+      "Peran": "Mengubah PPTX regulasi menjadi video narasi YouTube + perbaikan overlay angka/dubbing Indonesia.",
+      "Prioritas": "Konten YouTube"
+    },
+    {
+      "Area": "Video Pendek 9:16 & Angka",
+      "Alat_Model": "Remotion / Manim + Gemini API",
+      "Peran": "Membuat klip vertikal brand Sobat Pengadaan tanpa watermark & animasi hitungan presisi AHSP/HPS.",
+      "Prioritas": "Reels/TikTok/Shorts"
+    },
+    {
+      "Area": "Produk Excel AHSP",
+      "Alat_Model": "app_ahsp.py (pdfplumber + openpyxl)",
+      "Peran": "Mengekstrak PDF AHSP (Umum, Cipta Karya, Bina Marga, SMKK) menjadi workbook Excel otomatis siap jual.",
+      "Prioritas": "Produk Utama #1"
+    },
+    {
+      "Area": "Aplikasi Monitoring SPSE",
+      "Alat_Model": "spse-scraper-react + Gemini API",
+      "Peran": "Aplikasi web pencarian paket SPSE publik + ringkasan syarat kualifikasi AI (model SaaS Fase 4).",
+      "Prioritas": "Produk SaaS Fase 4"
+    },
+    {
+      "Area": "Sinkronisasi Antar Laptop",
+      "Alat_Model": "GitHub + file PROGRESS.md",
+      "Peran": "Menjaga kontinuitas kode & konteks chat Antigravity lintas PC secara aman tanpa API key bocor (.env).",
+      "Prioritas": "Setiap Akhir Sesi"
+    }
+  ]
+}
