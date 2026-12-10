@@ -949,14 +949,19 @@ elif menu == "🎯 KPI & Indikator":
     )
 
     if st.button("💾 Simpan Realisasi KPI", type="primary"):
+        edited_by_no = {
+            clean_int(row["No"], -1): row for _, row in edited_kpi.iterrows()
+        }
         updated_records = []
-        for idx, orig in enumerate(data["kpi"]):
+        for orig in data["kpi"]:
             rec = orig.copy()
-            rec["Realisasi"] = clean_float(edited_kpi.iloc[idx]["Realisasi"], 0.0)
-            if rec.get("Link") is None:
-                rec["Target_Bln1"] = clean_float(edited_kpi.iloc[idx]["Target_Bln1"], rec.get("Target_Bln1", 0.0))
-                rec["Target_Bln3"] = clean_float(edited_kpi.iloc[idx]["Target_Bln3"], rec.get("Target_Bln3", 0.0))
-                rec["Target_Bln6"] = clean_float(edited_kpi.iloc[idx]["Target_Bln6"], rec.get("Target_Bln6", 0.0))
+            edited_row = edited_by_no.get(clean_int(orig.get("No"), -1))
+            if edited_row is not None:
+                rec["Realisasi"] = clean_float(edited_row["Realisasi"], 0.0)
+                if rec.get("Link") is None:
+                    rec["Target_Bln1"] = clean_float(edited_row["Target_Bln1"], rec.get("Target_Bln1", 0.0))
+                    rec["Target_Bln3"] = clean_float(edited_row["Target_Bln3"], rec.get("Target_Bln3", 0.0))
+                    rec["Target_Bln6"] = clean_float(edited_row["Target_Bln6"], rec.get("Target_Bln6", 0.0))
             updated_records.append(rec)
         st.session_state.roadmap_data["kpi"] = updated_records
         save_data(st.session_state.roadmap_data)
